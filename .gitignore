@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+track.wav
+silent.mp4
+.venv/

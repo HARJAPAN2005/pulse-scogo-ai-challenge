@@ -1,0 +1,1 @@
+elapsed, frames, dropped, OCR, queued 4.0302971989999605 118 109 8 0

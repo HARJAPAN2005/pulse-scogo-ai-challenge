@@ -1,0 +1,4 @@
+#JSGF V1.0;
+grammar pulse;
+<pick> = open (inbox | notes | tasks);
+public <command> = <pick> [no <pick>] | cancel;
