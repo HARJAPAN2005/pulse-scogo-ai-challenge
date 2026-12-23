@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulse • local workspace</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<main>
+<header><h1><span>⌁</span> Pulse</h1><span class="tag">LOCAL WORKSPACE</span>
+<div class="spacer"></div><span id="network">Connecting…</span><button id="stop">Stop · Esc</button></header>
+<section class="bar"><button id="share">Share screen</button><button id="mic">Start microphone</button>
+<span class="spacer"></span><strong id="permission">Read only</strong><button id="arm" disabled>Allow view changes</button></section>
+<div class="grid">
+<section id="left">
+<div class="heading"><h2>Workspace</h2><button id="move">Move labels ↻</button></div>
+<div id="board"><canvas id="surface" width="960" height="260"></canvas>
+<button aria-label="Inbox" class="hit"></button><button aria-label="Notes" class="hit"></button><button aria-label="Tasks" class="hit"></button></div>
+<div class="paper"><div><span id="eyebrow">DEMO CONTENT</span><h2 id="title">Choose a section</h2></div>
+<div id="rows"><p>Try a sample on the right. Allow view changes to navigate by voice.</p></div></div>
+</section>
+<aside>
+<h3>Input</h3><div id="source">App canvas · synthetic clips</div>
+<div id="samples"><button data-name="inbox">Inbox</button><button data-name="notes">Notes</button><button data-name="tasks">Tasks</button>
+<button data-name="change">Correct mid-sentence</button><button data-name="cancel">Cancel</button></div>
+<h3>Speech</h3><div id="words" aria-live="polite">Waiting for audio</div>
+<h3>Execution</h3><div id="status">Waiting for a frame</div><div id="receipt">0 confirmed switches</div>
+</aside></div>
+<footer><span>Frames <b id="frames">0</b></span><span>Replaced <b id="drops">0</b></span><span>OCR runs <b id="ocr">0</b></span><span id="hint">Local processing only · No recording</span></footer>
+<p class="help">Share only this demo tab or its window. Keep both colored corner marks visible. Say “open inbox”, “open notes” or “open tasks”. Stop ends all streams.</p>
+</main></body></html>
